@@ -24,4 +24,9 @@
  */
 + (NSRange)bindingPortRange;
 
+/**
+ YES if verbose logging is enabled. NO otherwise.
+ */
++ (BOOL)verboseLoggingEnabled;
+
 @end
