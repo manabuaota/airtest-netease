@@ -16,11 +16,4 @@
  */
 - (void)start;
 
-/**
- Method that should be used to notify WebDriverAgent about XCTest framework failure
-
- @param failureDescription description of the failure
- */
-- (void)handleTestFailureWithDescription:(NSString *)failureDescription;
-
 @end
